@@ -16,6 +16,3 @@ Everything runs in the browser. Files never leave your computer, and no account 
 
 ## Limitations
 Works only for quizzes without images or tables.
-
-## Tech
-[JavaScript, HTML, CSS, plus your PDF/DOCX parsing libraries, e.g. pdf.js, mammoth.js]
