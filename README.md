@@ -5,7 +5,7 @@ Converts PDF and Word quizzes into QTI packages that import straight into Canvas
 **Live:** https://canvasquizgenerator-609c82e3a0cb.herokuapp.com/
 
 ## Impact
-Cut one teacher's quiz setup time by 99%. Started with one teacher; now rolling out across my high school.
+Cut one teacher's quiz setup time by 99%. Started with one teacher, who plans to share it with others.
 
 ## How it works
 1. Upload a PDF quiz.
