@@ -8,11 +8,12 @@ Converts PDF and Word quizzes into QTI packages that import straight into Canvas
 Cut one teacher's quiz setup time by 99%. Started with one teacher; now rolling out across my high school.
 
 ## How it works
-1. Drop in a PDF or DOCX quiz.
-2. The app parses the questions and answer choices and builds a QTI package.
-3. Download the package and import it into Canvas (Settings → Import Course Content → QTI .zip file).
+1. Upload a PDF quiz.
+2. The server extracts the text and uses Gemini to turn it into structured questions (multiple choice, free response, matching, and true/false).
+3. It builds a QTI package from those questions.
+4. Download the package and import it into Canvas (Settings → Import Course Content → QTI .zip file).
 
-Everything runs in the browser. Files never leave your computer, and no account is needed.
+No account needed. Uploaded files are deleted after conversion. Quiz text is sent to Google's Gemini API to be parsed.
 
 ## Limitations
 Works only for quizzes without images or tables.
